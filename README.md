@@ -18,7 +18,6 @@ STM32 负责四轮编码器测速、电机 PID、IMU 姿态、ELRS 遥控与串�
 | 控制板、RGB 灯板、无线串口板 | [PCB 工程与预览](hardware/README.md) |
 | 底盘、转接板和打印支架 | [机械结构](hardware/structure) |
 | 发布包、镜像状态与校验 | [发布说明](docs/RELEASE.md) |
-| 首次发布的软件检查 | [验证记录](docs/VALIDATION.md) |
 | 许可证及第三方组件 | [许可说明](THIRD_PARTY_NOTICES.md) |
 
 ## 获取与使用
@@ -30,7 +29,7 @@ cd ROS-Car-STM32-RDKX5
 
 **固件**：在 VS Code 中打开 `ROS_car_V1/`，按环境教程创建自己的 `tools/local.settings.json`，再编译和烧录。
 
-**RDK X5**：按部署入口准备 Ubuntu 22.04 / ROS 2 Humble。可以把 `RDKX5Car/src/` 复制到自己的 ROS 工作空间，或使用保留原校验值的 `RDKX5Car/archives/WORKSPACE_SRC.tar.gz`，两者源码内容相同。
+**RDK X5**：按部署入口准备 Ubuntu 22.04 / ROS 2 Humble。直接把 `RDKX5Car/src/` 复制到自己的 ROS 工作空间即可编译运行。
 
 ```bash
 # 在已安装 ROS 2 Humble 的 Linux 环境中执行
@@ -53,7 +52,6 @@ ROS-Car-STM32-RDKX5/
 ├── ROS_car_V1/           STM32 固件、工具与联调教程
 ├── RDKX5Car/
 │   ├── src/              ROS 2 包、雷达和相机驱动
-│   ├── archives/         经 SHA-256 校验的原始源码归档
 │   ├── docker/           Compose、配置模板与重建 Dockerfile
 │   ├── scripts/          依赖安装、环境检查、导出和恢复
 │   └── docs/             板卡及电脑部署说明
